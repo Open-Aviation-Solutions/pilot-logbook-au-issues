@@ -1,0 +1,46 @@
+name: Report a problem or suggest a change
+description: A bug, something confusing, or an idea for PilotLogbookAU
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve PilotLogbookAU. Please don't include personal details
+        or your logbook's contents; describe the flight or entry in general terms.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of issue is this?
+      options:
+        - Bug (something doesn't work as expected)
+        - Rule or calculation looks wrong (e.g. a currency or total)
+        - Feature request
+        - Question or something confusing
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened, or what would you like?
+      description: For a bug, include what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Bugs only. What did you do, in order?
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: If you know it.
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device
+      placeholder: e.g. Firefox 140 on Linux, Safari on iPhone
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else
+      description: Screenshots (with personal details removed), references to CASA rules, etc.
