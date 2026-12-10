@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for helping improve PilotLogbookAU. Please don't include personal details
+        Thanks for helping improve Pilot Logbook AU. Please don't include personal details
         or your logbook's contents; describe the flight or entry in general terms.
   - type: dropdown
     id: kind
@@ -20,7 +20,7 @@ body:
   - type: textarea
     id: description
     attributes:
-      label: What happened, or what would you like?
+      label: What happened, or didn't happen that you expected?
       description: For a bug, include what you expected to happen instead.
     validations:
       required: true
