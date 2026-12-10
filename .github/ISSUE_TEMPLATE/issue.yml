@@ -35,10 +35,10 @@ body:
       label: App version
       description: If you know it.
   - type: input
-    id: browser
+    id: device
     attributes:
-      label: Browser and device
-      placeholder: e.g. Firefox 140 on Linux, Safari on iPhone
+      label: Device
+      placeholder: e.g. Pixel 8 on Android 15, iPhone 15 on iOS 18
   - type: textarea
     id: extra
     attributes:
